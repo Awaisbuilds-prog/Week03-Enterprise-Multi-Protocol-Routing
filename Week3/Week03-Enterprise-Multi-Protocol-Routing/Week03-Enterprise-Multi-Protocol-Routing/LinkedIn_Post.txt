@@ -1,0 +1,21 @@
+Week 03 – Enterprise Multi-Protocol Routing Challenge
+
+I’m sharing my Week 03 networking assignment completed as part of the Network Administration Internship at IT-SIMPLERA SOLUTIONS.
+
+For this project, I worked in Cisco Packet Tracer on enterprise network configuration and routing concepts.
+
+The submitted evidence includes:
+- Router interface configuration
+- OSPF neighbor verification
+- RIP configuration
+- VLSM/IP addressing work
+- Connectivity testing using ping
+- Traceroute verification
+
+This assignment helped me practise network configuration, routing, connectivity testing, and troubleshooting.
+
+Thank you to IT-SIMPLERA SOLUTIONS and my supervisor, Jawad Qayum, for the learning opportunity.
+
+GitHub repository: [Add your repository URL here]
+
+#Networking #CiscoPacketTracer #OSPF #RIP #NetworkAdministration #RoutingProtocols #ITInternship
